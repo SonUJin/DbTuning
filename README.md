@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0b8bfd12-d13f-4712-8696-fa3bcc08517d
+
 # DbTuning
 
 ## 목적
@@ -71,4 +75,6 @@
 	* '저장' 및 '연속 저장'을 통해 시간을 기록한 표가 만들어졌다면 'CSV저장'을 눌러 csv 파일로 저장 후 엑셀 등으로 볼 수 있습니다.
 	
 ### 5. 프로그램 사용 영상
-[프로그램 사용 영상 보기](Images/DBTuning.mp4)
+
+https://github.com/user-attachments/assets/258023b1-d475-42f8-85ea-ccf3eef504a3
+
