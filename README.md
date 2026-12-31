@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/0b8bfd12-d13f-4712-8696-fa3bcc08517d
-
 # DbTuning
 
 ## 목적
